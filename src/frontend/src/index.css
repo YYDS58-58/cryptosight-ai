@@ -1,0 +1,231 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "GeneralSans", sans-serif;
+    --font-body: "DMSans", sans-serif;
+    --font-mono: "GeistMono", monospace;
+    --radius: 0.375rem;
+
+    --background: 0.99 0 0;
+    --foreground: 0.15 0 0;
+    --card: 1.0 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 1.0 0 0;
+    --popover-foreground: 0.15 0 0;
+
+    --primary: 0.72 0.13 265;
+    --primary-foreground: 0.98 0 0;
+
+    --secondary: 0.95 0 0;
+    --secondary-foreground: 0.25 0 0;
+    --muted: 0.95 0 0;
+    --muted-foreground: 0.5 0 0;
+
+    --accent: 0.72 0.13 265;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.9 0 0;
+    --input: 0.9 0 0;
+    --ring: 0.72 0.13 265;
+
+    --success: 0.55 0.18 145;
+    --success-muted: 0.55 0.18 145;
+    --warning: 0.67 0.22 76;
+    --info: 0.72 0.13 265;
+
+    --chart-1: 0.55 0.18 145;
+    --chart-2: 0.5 0.22 25;
+    --chart-3: 0.67 0.22 76;
+    --chart-4: 0.72 0.13 265;
+    --chart-5: 0.6 0.15 250;
+
+    --sidebar: 0.98 0 0;
+    --sidebar-foreground: 0.15 0 0;
+    --sidebar-primary: 0.72 0.13 265;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.95 0 0;
+    --sidebar-accent-foreground: 0.25 0 0;
+    --sidebar-border: 0.9 0 0;
+    --sidebar-ring: 0.72 0.13 265;
+  }
+
+  .dark {
+    --background: 0.11 0 0;
+    --foreground: 0.93 0 0;
+    --card: 0.155 0 0;
+    --card-foreground: 0.93 0 0;
+    --popover: 0.2 0 0;
+    --popover-foreground: 0.93 0 0;
+
+    --primary: 0.72 0.13 265;
+    --primary-foreground: 0.1 0 0;
+
+    --secondary: 0.2 0 0;
+    --secondary-foreground: 0.82 0 0;
+    --muted: 0.2 0 0;
+    --muted-foreground: 0.5 0 0;
+
+    --accent: 0.72 0.13 265;
+    --accent-foreground: 0.1 0 0;
+
+    --destructive: 0.48 0.28 20;
+    --destructive-foreground: 0.93 0 0;
+
+    --border: 0.24 0 0;
+    --input: 0.22 0 0;
+    --ring: 0.72 0.13 265;
+
+    --success: 0.56 0.2 145;
+    --warning: 0.67 0.22 76;
+    --info: 0.72 0.13 265;
+
+    --chart-1: 0.56 0.2 145;
+    --chart-2: 0.48 0.28 20;
+    --chart-3: 0.67 0.22 76;
+    --chart-4: 0.72 0.13 265;
+    --chart-5: 0.6 0.15 250;
+
+    --sidebar: 0.135 0 0;
+    --sidebar-foreground: 0.93 0 0;
+    --sidebar-primary: 0.72 0.13 265;
+    --sidebar-primary-foreground: 0.1 0 0;
+    --sidebar-accent: 0.2 0 0;
+    --sidebar-accent-foreground: 0.82 0 0;
+    --sidebar-border: 0.24 0 0;
+    --sidebar-ring: 0.72 0.13 265;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "GeneralSans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GeistMono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .text-success {
+    color: oklch(var(--success));
+  }
+
+  .bg-success\/10 {
+    background-color: oklch(var(--success) / 0.1);
+  }
+
+  .border-success\/30 {
+    border-color: oklch(var(--success) / 0.3);
+  }
+
+  .text-warning {
+    color: oklch(var(--warning));
+  }
+
+  .bg-warning\/10 {
+    background-color: oklch(var(--warning) / 0.1);
+  }
+
+  .border-warning\/30 {
+    border-color: oklch(var(--warning) / 0.3);
+  }
+
+  .text-info {
+    color: oklch(var(--info));
+  }
+
+  .bg-info\/10 {
+    background-color: oklch(var(--info) / 0.1);
+  }
+
+  .border-info\/30 {
+    border-color: oklch(var(--info) / 0.3);
+  }
+
+  .bg-destructive\/10 {
+    background-color: oklch(var(--destructive) / 0.1);
+  }
+
+  .border-destructive\/30 {
+    border-color: oklch(var(--destructive) / 0.3);
+  }
+
+  .card-elevated {
+    @apply bg-card border border-border shadow-md;
+  }
+
+  .data-mono {
+    font-family: var(--font-mono), monospace;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+
+  .price-display {
+    font-family: var(--font-mono), monospace;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .section-label {
+    @apply text-xs font-medium uppercase tracking-widest text-muted-foreground;
+  }
+
+  .sidebar-collapsed {
+    width: 56px;
+  }
+
+  .sidebar-expanded {
+    width: 220px;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: oklch(var(--border));
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: oklch(var(--muted-foreground) / 0.5);
+  }
+}

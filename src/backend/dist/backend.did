@@ -1,0 +1,25 @@
+type Timestamp = int;
+type Result = 
+ variant {
+   err: text;
+   ok: vec CoinData;
+ };
+type DataSource = 
+ variant {
+   Binance;
+   CoinGecko;
+   OKX;
+ };
+type CoinData = 
+ record {
+   change24h: float64;
+   lastUpdated: Timestamp;
+   price: float64;
+   symbol: text;
+ };
+service : {
+  fetchMarketData: () -> (Result);
+  fetchMarketDataFromSource: (source: DataSource) -> (Result);
+  getActiveDataSource: () -> (DataSource);
+  setActiveDataSource: (source: DataSource) -> ();
+}

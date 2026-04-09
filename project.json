@@ -1,0 +1,26 @@
+{
+  "overview": "A professional AI-powered cryptocurrency trading analysis dashboard featuring market overview, coin-by-coin technical analysis, AI signal tracking, news interpretation, daily review logs, strategy rules library, and an admin demo panel. Built with a dark trading terminal aesthetic for desktop-first use.",
+  "features": [
+    "Market overview with BTC/ETH/AVAX/SOL prices and 24h changes",
+    "Coin analysis with 1H/4H/1D trend judgments, support/resistance, RSI/MACD/BOLL",
+    "AI conclusion display (做多/观望/轻仓试仓/减仓/止损观察)",
+    "AI Signals Center with direction, strength, and risk filtering",
+    "News interpretation with AI analysis and market impact ratings",
+    "Daily review timeline with judgment validation and improvement notes",
+    "Strategy library with trading rules in card format",
+    "Admin demo panel with editable content and history viewer",
+    "Dark theme, professional trading terminal design"
+  ],
+  "category": "finance-trading",
+  "tags": [
+    "crypto",
+    "trading",
+    "dashboard",
+    "ai",
+    "analysis",
+    "signals",
+    "market",
+    "fintech"
+  ],
+  "last_updated": "2026-04-09T09:26:34.079Z"
+}
